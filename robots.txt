@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://che-taco-valencia.pages.dev/sitemap.xml
